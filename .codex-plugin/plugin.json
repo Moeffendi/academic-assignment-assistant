@@ -1,0 +1,22 @@
+{
+  "author": {
+    "email": "mahamadhosni@gmail.com",
+    "name": "Muhemmed Hussni Effendi"
+  },
+  "description": "Guide a student through one assignment question at a time using attached study materials and instructor guidelines, with translations and explanations in the student's chosen language, source passages, and a final B2-level English write-up based on the student's answers.",
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Education",
+    "defaultPrompt": "Start my assignment.",
+    "developerName": "Muhemmed Hussni Effendi",
+    "displayName": "Academic Assignment Assistant (AAA)",
+    "longDescription": "Guide students one question at a time using verified course materials, progressive hints, their chosen guidance language, and final instructor-aligned academic writing grounded in their own answers.",
+    "shortDescription": "Guided academic assignments"
+  },
+  "keywords": [],
+  "name": "guided-academic-assignments",
+  "skills": "./skills",
+  "version": "0.1.0"
+}
