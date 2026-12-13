@@ -15,7 +15,7 @@ AAA is a guided academic assignment plugin that helps a student work through an 
 
 ## Download and installation
 
-1. Obtain [guided-academic-assignments.zip](dist/guided-academic-assignments.zip) from this repository.
+1. [Download AAA v0.1.0 (ZIP)](https://raw.githubusercontent.com/Moeffendi/academic-assignment-assistant/main/dist/guided-academic-assignments.zip) directly. A GitHub account is not required.
 2. In a ChatGPT or Codex environment that supports importing a private plugin package, use its supported plugin import or creation workflow and select the ZIP.
 3. Verify the plugin is identified as Academic Assignment Assistant (AAA), with package name `guided-academic-assignments` and version `0.1.0`.
 4. Enable or select the plugin in a new conversation, where supported.
@@ -40,4 +40,4 @@ Private plugin imports are account- and environment-dependent. Hosting a ZIP her
 - [CHANGELOG.md](CHANGELOG.md) — version history.
 - [SHA256SUMS](dist/SHA256SUMS) — archive checksums.
 
-The archived source and plugin behavior have been preserved without edits. This repository is a private version archive, not a public plugin listing or a grant of distribution rights.
+The archived source and plugin behavior have been preserved without edits. This repository is a public version archive. It is not a listing in the ChatGPT plugin directory or a grant of redistribution rights.
